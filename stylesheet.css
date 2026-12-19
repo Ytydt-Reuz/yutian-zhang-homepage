@@ -59,6 +59,7 @@ strong { font-weight: 700; }
 
 footer { margin-top: 40px; text-align: center; color: #9ca3af; font-size: 12px; }
 footer a { color: #9ca3af; }
+.last-edit { color: #6b7280; font-size: 13px; margin-bottom: 4px; }
 
 @media (max-width: 720px) {
   .profile-section { flex-direction: column-reverse; padding: 22px 18px; }
@@ -73,3 +74,6 @@ footer a { color: #9ca3af; }
 span.papertitle { color: #111827; }
 .timeline-role-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; }
 .timeline-advisors { color: #6b7280; white-space: nowrap; }
+.pub-filters.pub-scope { margin-bottom: 8px; }
+.pub-scope button { font-weight: 600; padding: 4px 16px; }
+.pub-scope button.active, .pub-scope button:hover { background: #111827; border-color: #111827; color: #fff; }

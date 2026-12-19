@@ -1,14 +1,34 @@
 document.addEventListener('DOMContentLoaded', function () {
-  var buttons = document.querySelectorAll('.pub-filters button');
+  var scopeButtons = document.querySelectorAll('.pub-scope button');
+  var topicButtons = document.querySelectorAll('.pub-topics button');
   var papers = document.querySelectorAll('.paper');
-  buttons.forEach(function (button) {
+  var scope = 'selected';
+  var topic = 'all';
+
+  function update() {
+    papers.forEach(function (paper) {
+      var topics = (paper.getAttribute('data-topics') || '').split(' ');
+      var inScope = scope === 'all' || paper.getAttribute('data-selected') === 'true';
+      var inTopic = topic === 'all' || topics.indexOf(topic) !== -1;
+      paper.classList.toggle('hidden', !(inScope && inTopic));
+    });
+  }
+
+  scopeButtons.forEach(function (button) {
     button.addEventListener('click', function () {
-      var topic = button.getAttribute('data-filter');
-      buttons.forEach(function (other) { other.classList.toggle('active', other === button); });
-      papers.forEach(function (paper) {
-        var topics = (paper.getAttribute('data-topics') || '').split(' ');
-        paper.classList.toggle('hidden', topic !== 'all' && topics.indexOf(topic) === -1);
-      });
+      scope = button.getAttribute('data-scope');
+      scopeButtons.forEach(function (other) { other.classList.toggle('active', other === button); });
+      update();
     });
   });
+
+  topicButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      topic = button.getAttribute('data-filter');
+      topicButtons.forEach(function (other) { other.classList.toggle('active', other === button); });
+      update();
+    });
+  });
+
+  update();
 });

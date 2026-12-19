@@ -4,11 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yutian Zhang</title>
-  <meta name="description" content="Yutian Zhang — M.S. student at Zhejiang University working on embodied AI, VLA / world action models and mobile manipulation.">
+  <meta name="description" content="Yutian Zhang — M.S. student at Zhejiang University working on embodied AI, RUA / VLA / world models and mobile manipulation.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="stylesheet.css">
-  <link rel="icon" href="images/profile.jpg">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="images/favicon-zju.png">
+  <link rel="apple-touch-icon" href="images/favicon-zju.png">
   <script src="filter.js" defer></script>
 </head>
 <body>
@@ -28,7 +30,7 @@
       </p>
       <p>
         Before that, I received my B.S. in Computer Science from China University of Petroleum-Beijing,
-        ranking 1st out of 122 students.
+        ranking in the top 1% of my class.
       </p>
       <p>
         My research interests lie in <strong>embodied AI</strong>, <strong>robot learning</strong> and <strong>embodied agents</strong>,
@@ -50,8 +52,10 @@
   <h2>Recent News</h2>
   <div class="news-panel">
     <ul>
+      <li><span class="news-date">2026.12</span><a href="https://doczbs.github.io/ShallowTraining/">Shallow Training, Deep Gains</a> is released on arXiv: depth-scalable reward fine-tuning for looped models.</li>
       <li><span class="news-date">2026.11</span><a href="https://ytydt-reuz.github.io/WB-RSI-Website/">WB-RSI</a> is released on arXiv: recursive self-improvement for humanoid whole-body manipulation.</li>
       <li><span class="news-date">2026.10</span><a href="https://rah-xephon.github.io/FlowVLA-page/">FlowVLA</a> is released on arXiv: flow-aware physical completion for quantitative robotic pouring.</li>
+      <li><span class="news-date">2026.09</span><a href="https://arxiv.org/abs/2609.15012">Atomic Motion Coordinate</a> is released on arXiv: language-steerable and force-responsive VLA manipulation.</li>
       <li><span class="news-date">2026</span><a href="https://ytydt-reuz.github.io/FWBC-VLA/">FWBC-VLA</a> is accepted to <strong>AAAI 2027</strong>.</li>
       <li><span class="news-date">2026.08</span><a href="https://arxiv.org/abs/2608.20114">DECOWAM</a> and <a href="https://arxiv.org/abs/2608.20735">ForeTime-VLA</a> are released on arXiv.</li>
       <li><span class="news-date">2025.09</span>Started my Master's study at Zhejiang University.</li>
@@ -75,7 +79,7 @@
       <div>
         <div class="timeline-head"><span class="timeline-title"><a href="https://www.deeprobotics.cn/en/">DEEP Robotics</a></span><span class="timeline-date">Apr. 2026 – Present</span></div>
         <div class="timeline-role-row"><span class="timeline-role">Research Intern, Embodied Manipulation Department</span><span class="timeline-advisors">Advisors: Zhen Chu and Dong Wei</span></div>
-        <div class="timeline-detail">Training whole-body control policies for the DR02, S10 and M20 robots; training robot-used agents (RUAs), VLA models and world action models (WAMs) for whole-body loco-manipulation; and building a portable demonstration collection system for mobile manipulation.</div>
+        <div class="timeline-detail">Training whole-body control policies for the DR02, S10 and M20 robots; training robot-used agents (RUAs), VLA models and world models for whole-body loco-manipulation; and building a portable demonstration collection system for mobile manipulation.</div>
       </div>
     </div>
     <div class="timeline-item">
@@ -98,8 +102,12 @@
 
   <h2>Research</h2>
   <p class="note">* indicates equal contribution, † indicates corresponding author. Full list on <a href="https://scholar.google.com/citations?user=dLFXuK0AAAAJ&amp;hl=en">Google Scholar</a>.</p>
-  <div class="pub-filters">
-    <button class="active" data-filter="all">All</button>
+  <div class="pub-filters pub-scope">
+    <button class="active" data-scope="selected">Selected</button>
+    <button data-scope="all">All</button>
+  </div>
+  <div class="pub-filters pub-topics">
+    <button class="active" data-filter="all">All Topics</button>
     <button data-filter="humanoid">Humanoid</button>
     <button data-filter="mobile">Mobile Manipulation</button>
     <button data-filter="vla">VLA</button>
@@ -108,7 +116,7 @@
   </div>
 
   <div class="papers">
-    <div class="paper" data-topics="mobile vla">
+    <div class="paper" data-topics="mobile vla" data-selected="true">
       <a class="paper-media" href="https://ytydt-reuz.github.io/FWBC-VLA/">
         <video autoplay muted loop playsinline preload="metadata" poster="images/fwbc.jpg">
           <source src="videos/fwbc-preview.mp4" type="video/mp4">
@@ -131,7 +139,7 @@
       </div>
     </div>
 
-    <div class="paper" data-topics="humanoid wm">
+    <div class="paper" data-topics="humanoid wm" data-selected="true">
       <a class="paper-media" href="https://ytydt-reuz.github.io/WB-RSI-Website/">
         <video autoplay muted loop playsinline preload="metadata" poster="images/wbrsi.jpg">
           <source src="videos/wbrsi-preview.mp4" type="video/mp4">
@@ -159,7 +167,7 @@
       </div>
     </div>
 
-    <div class="paper" data-topics="mobile">
+    <div class="paper" data-topics="mobile" data-selected="true">
       <a class="paper-media" href="https://ytydt-reuz.github.io/vommi/">
         <img src="images/vommi.jpg" alt="VOMMI portable data pipeline and real-world rollouts on the DEEP Robotics M20S" loading="lazy">
       </a>
@@ -180,7 +188,7 @@
       </div>
     </div>
 
-    <div class="paper" data-topics="vla">
+    <div class="paper" data-topics="humanoid vla">
       <a class="paper-media" href="https://rah-xephon.github.io/FlowVLA-page/">
         <video autoplay muted loop playsinline preload="metadata" poster="images/flowvla.jpg">
           <source src="https://rah-xephon.github.io/FlowVLA-page/assets/video/demos/flowvla-200g-199-7.mp4" type="video/mp4">
@@ -200,14 +208,14 @@
         <p class="paper-summary">A recurrent force observer tracks poured flow and mass while a tail model anticipates residual outflow, achieving 13.1 g MacroMAE and 83.5% of pours within ±10% of the target.</p>
       </div>
     </div>
-    <div class="paper" data-topics="mobile vla wm">
+    <div class="paper" data-topics="mobile vla wm" data-selected="true">
       <a class="paper-media framework" href="https://arxiv.org/abs/2608.20114">
         <img src="images/decowam.jpg" alt="DECOWAM framework" loading="lazy">
       </a>
       <div>
         <a class="papertitle" href="https://arxiv.org/abs/2608.20114">DECOWAM: Decoupled Whole-Body World-Action Model for Legged Mobile Manipulation</a>
         <div class="authors">
-          Siyuan Ma, <a href="https://scholar.google.com/citations?user=3lSDeIAAAAAJ">Boshi Zhang</a>, <strong>Yutian Zhang</strong>, Qinglian Wu, Jiaqi Zhai, Dong Wei, Qiaojun Yu
+          Siyuan Ma*, <a href="https://scholar.google.com/citations?user=3lSDeIAAAAAJ">Boshi Zhang</a>*, <strong>Yutian Zhang*</strong>, Qinglian Wu, Jiaqi Zhai, Dong Wei†, Qiaojun Yu†
         </div>
         <div><span class="venue-label">arXiv 2026</span></div>
         <div class="paper-links">
@@ -217,14 +225,14 @@
       </div>
     </div>
 
-    <div class="paper" data-topics="vla wm">
+    <div class="paper" data-topics="vla wm" data-selected="true">
       <a class="paper-media framework" href="https://arxiv.org/abs/2608.20735">
         <img src="images/foretime.jpg" alt="ForeTime-VLA framework" loading="lazy">
       </a>
       <div>
         <a class="papertitle" href="https://arxiv.org/abs/2608.20735">ForeTime-VLA: Causal Future-Token Distillation from a World Action Model for Conveyor-Belt Manipulation</a>
         <div class="authors">
-          Siyuan Ma, <strong>Yutian Zhang</strong>, <a href="https://scholar.google.com/citations?user=3lSDeIAAAAAJ">Boshi Zhang</a>, Qinglian Wu, Jiaqi Zhai, Dong Wei, Xiaojin Huang
+          Siyuan Ma*, <strong>Yutian Zhang*</strong>, <a href="https://scholar.google.com/citations?user=3lSDeIAAAAAJ">Boshi Zhang</a>*, Qinglian Wu, Jiaqi Zhai, Dong Wei†, Xiaojin Huang†
         </div>
         <div><span class="venue-label">arXiv 2026</span></div>
         <div class="paper-links">
@@ -233,7 +241,59 @@
         <p class="paper-summary">Distills future-aware tokens from a frozen world-action-model teacher into a causal &pi;<sub>0.5</sub> policy, reaching 58.9% slow-moving grasp success on a conveyor belt, 22.2 points above the next-best baseline.</p>
       </div>
     </div>
-    <div class="paper" data-topics="nav">
+    <div class="paper" data-topics="humanoid vla">
+      <a class="paper-media framework" href="https://arxiv.org/abs/2609.15012">
+        <img src="images/atomic.jpg" alt="Atomic Motion Coordinate framework and real-robot tasks" loading="lazy">
+      </a>
+      <div>
+        <a class="papertitle" href="https://arxiv.org/abs/2609.15012">Atomic Motion Coordinate for Language-Steerable and Force-Responsive Manipulation</a>
+        <div class="authors">
+          Jiaqi Zhai, Jingkai Zhao, Chen Yang, Siyuan Ma, <strong>Yutian Zhang</strong>, Liwen Yang, Qinglian Wu, Weiqi Fan, Yifei Wang, Yi Zheng, Chenxi Gu, Dong Wei†, Wei Zhang†
+        </div>
+        <div><span class="venue-label">arXiv 2026</span></div>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2609.15012">arXiv</a> /
+          <a href="https://arxiv.org/pdf/2609.15012">PDF</a>
+        </div>
+        <p class="paper-summary">Grounds per-arm signed translation, rotation and hold atoms from language and kinematics and injects them into every VLA action-expert block, with contact history reshaping the same coordinate; this raises out-of-distribution fruit-sorting progress from 60.5% to 87.8% and improves force-sensitive plug and vase tasks in real-robot trials.</p>
+      </div>
+    </div>
+    <div class="paper" data-topics="">
+      <a class="paper-media framework" href="https://doczbs.github.io/ShallowTraining/">
+        <img src="images/looped.jpg" alt="Shallow versus full-depth reward training for looped models" loading="lazy">
+      </a>
+      <div>
+        <a class="papertitle" href="https://doczbs.github.io/ShallowTraining/">Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models</a>
+        <div class="authors">
+          Boshi Zhang*†, SiYuan Ma*, Yudong Gao*, <strong>Yutian Zhang</strong>, Fenghua Zhang, Xiaojin Huang, Runhan Huang
+        </div>
+        <div><span class="venue-label">arXiv 2026</span></div>
+        <div class="paper-links">
+          <a href="https://doczbs.github.io/ShallowTraining/">project page</a> /
+          <a href="https://arxiv.org/abs/2612.03067">arXiv</a> /
+          <a href="https://github.com/DocZbs/ShallowTraining">code</a>
+        </div>
+        <p class="paper-summary">Shows that reward fine-tuning looped models on shallow rollouts, then deploying the shared block at full depth, beats full-depth training under matched budgets across image generation, language reasoning and vision-language understanding.</p>
+      </div>
+    </div>
+    <div class="paper" data-topics="nav mobile">
+      <a class="paper-media framework" href="https://arxiv.org/abs/2610.23883">
+        <img src="images/throwing.jpg" alt="Whole-body kinetic coordination framework and multi-terrain real-robot deployment" loading="lazy">
+      </a>
+      <div>
+        <a class="papertitle" href="https://arxiv.org/abs/2610.23883">Learning Whole-Body Kinetic Coordination for Wheeled-Quadruped Long-Range Throwing</a>
+        <div class="authors">
+          Qinglian Wu, Yidian Hu, Weiqi Fan, <strong>Yutian Zhang</strong>, Siyuan Ma, Jiaqi Zhai, Dong Wei, Li Xu
+        </div>
+        <div><span class="venue-label">arXiv 2026</span></div>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2610.23883">arXiv</a> /
+          <a href="https://arxiv.org/pdf/2610.23883">PDF</a>
+        </div>
+        <p class="paper-summary">Combines SQP-based kinetic-chain arm trajectory optimization with a reference-guided RL policy for whole-body base coordination, reaching a 16.64 m/s release speed and 28.25 m throwing distance, and is validated on flat ground, grass, slopes and rough roads.</p>
+      </div>
+    </div>
+    <div class="paper" data-topics="nav" data-selected="true">
       <div class="paper-media framework">
         <img src="images/dlyst-hrl.jpg" alt="DLyST-HRL framework and real-world Unitree A1 navigation experiments" loading="lazy">
       </div>
@@ -261,7 +321,8 @@
   </ul>
 
   <footer>
-    Last updated December 2026. Layout inspired by <a href="https://hrh6666.github.io/">Runhan Huang's homepage</a>.
+    <div class="last-edit">Last edited: December 2026</div>
+    Layout inspired by <a href="https://hrh6666.github.io/">Runhan Huang's homepage</a>.
   </footer>
 </div>
 </body>
