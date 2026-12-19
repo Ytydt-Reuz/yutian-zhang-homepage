@@ -67,3 +67,9 @@ footer a { color: #9ca3af; }
   .timeline-logo { justify-content: flex-start; }
   .paper { grid-template-columns: 1fr; gap: 12px; }
 }
+.inline-affiliation-logo.wordmark-logo { height: 14px; vertical-align: -1px; margin: 0 1px 0 2px; }
+.paper-media.framework { background: #fff; border: 1px solid #e8edf2; }
+.paper-media.framework img { object-fit: contain; padding: 4px; }
+span.papertitle { color: #111827; }
+.timeline-role-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; }
+.timeline-advisors { color: #6b7280; white-space: nowrap; }
